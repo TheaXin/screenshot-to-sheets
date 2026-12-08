@@ -4,7 +4,8 @@
 | --- | --- |
 | `src/main.swift` | AppKit 菜单栏、Carbon 全局快捷键、屏幕录制权限、区域截图、剪贴板及文件识别入口 |
 | `src/Table.swift` | Vision 识别、行列推断及 TSV 输出 |
-| `src/Info.plist` | 应用标识、版本和最低系统版本 |
+| `src/Info.plist` | 应用标识、版本、图标文件和最低系统版本 |
+| `assets/logo.png` | README 和 macOS 应用图标共用的原图，构建时生成 `AppIcon.icns`。 |
 | `build.sh`、`tools/swift-tool.sh` | 本机架构构建及临时签名。遇到特定 Command Line Tools 重复模块定义时，构建脚本用项目内的临时覆盖文件，需本机有 Python 3。 |
 | `tests/MakeFixture.swift`、`tests/check.sh` | 生成合成表格并逐字节对比预期 TSV |
 

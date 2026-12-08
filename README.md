@@ -6,7 +6,7 @@ Mac 菜单栏工具。按 **⇧⌥⌘G** 框选屏幕上的表格，用 Apple Vi
 
 ## 安装
 
-1. Apple 芯片 Mac 下载并解压 `ScreenshotToSheets-v1.0.0-macos-arm64.zip`，把「截图转表格.app」拖进「应用程序」，然后双击打开。Intel Mac 可按下方步骤从源码构建。
+1. Apple 芯片 Mac 从[发布页](https://github.com/TheaXin/screenshot-to-sheets/releases/latest)下载并解压 `ScreenshotToSheets-v1.0.1-macos-arm64.zip`，把「截图转表格.app」拖进「应用程序」，然后双击打开。Intel Mac 可按下方步骤从源码构建。
 2. 首次打开时，如果 macOS 拦截，核对下载来源后，在「系统设置 → 隐私与安全性」找到该应用的「仍要打开」。安装包采用临时签名，未经过 Apple 公证。[Apple 打开应用说明](https://support.apple.com/zh-cn/102445)
 3. 菜单栏出现 **▦** 后，按 **⇧⌥⌘G**。首次用到框选时，在「系统设置 → 隐私与安全性 → 屏幕与系统音频录制」允许「截图转表格」，然后退出并重新打开应用。
 
