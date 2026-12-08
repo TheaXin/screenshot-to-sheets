@@ -1,5 +1,7 @@
 # 截图转表格
 
+<img src="assets/logo.png" width="144" height="144" alt="截图转表格 Logo">
+
 Mac 菜单栏工具。按 **⇧⌥⌘G** 框选屏幕上的表格，用 Apple Vision 在本机识别文字并复制成 TSV。回到 Google Sheets，选中起始单元格，按 **⌘V** 粘贴。
 
 ## 安装
